@@ -15,6 +15,9 @@ exclude = ["/ci/*", "/.github/*"]
 edition = "2021"
 rust-version = "1.60"
 
+[lib]
+crate-type = ["lib", "dylib"]
+
 [package.metadata.docs.rs]
 features = ["std"]
 rustdoc-args = ["--generate-link-to-definition"]
